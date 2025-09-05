@@ -1,0 +1,5 @@
+.sidebar { background: rgba(255,255,255,.7); backdrop-filter: blur(8px); border:1px solid rgba(0,0,0,.06); border-radius:16px; padding:18px; }
+.brand { font-size:18px; margin:0 0 10px; }
+.link { display:block; padding:10px 12px; margin:6px 0; border-radius:10px; color:#111; text-decoration:none; background:#fff; box-shadow:0 4px 10px rgba(0,0,0,.05); }
+.link:hover { background:#4f46e5; color:#fff; }
+.active { background:#111827; color:#fff; }
